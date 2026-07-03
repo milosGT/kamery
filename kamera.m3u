@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="kamera1" tvg-name="Kamera Parkovisko" tvg-logo="" group-title="Kamery",Kamera Parkovisko
+rtsp://admin:milos2406GT@192.168.1.60:554/Streaming/Channels/101
